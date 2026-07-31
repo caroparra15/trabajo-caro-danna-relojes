@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LuxTime | Contacto</title>
+    <meta
+      name="description"
+      content="Contacte con LuxTime: formulario con validación visual, correo, teléfono y redes sociales."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <div class="contenedor cabecera__inner">
+        <a href="index.html" class="marca">Lux<span>Time</span></a>
+        <input type="checkbox" id="menu" class="menu-check" />
+        <label for="menu" class="menu-btn">&#9776;</label>
+        <nav class="nav">
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="producto.html">Producto</a></li>
+            <li><a href="historia.html">Historia</a></li>
+            <li><a href="contacto.html" class="activo">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="pagina-titulo">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / Contacto</p>
+        <div class="linea-oro"></div>
+        <h1 class="seccion-titulo">Hablemos de tiempo</h1>
+        <p class="seccion-sub">
+          Atención personalizada para colección, personalización y servicio técnico.
+        </p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor contacto-grid">
+        <!-- Formulario: validación sólo visual con CSS -->
+        <form novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" type="text" placeholder="Ej. Ana María Torres" required pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]{6,}" />
+            <span class="aviso">Ingrese nombre y apellido (mínimo 6 letras).</span>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" type="email" placeholder="nombre@correo.com" required />
+            <span class="aviso">El correo no tiene un formato válido.</span>
+          </div>
+
+          <div class="campo">
+            <label for="telefono">Teléfono</label>
+            <input id="telefono" type="tel" placeholder="+57 300 000 0000" required pattern="[+0-9\s()-]{7,18}" />
+            <span class="aviso">Use entre 7 y 18 dígitos, puede incluir indicativo.</span>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" placeholder="Cuéntenos qué pieza le interesa…" required minlength="20"></textarea>
+            <span class="aviso">El mensaje debe tener al menos 20 caracteres.</span>
+          </div>
+
+          <button type="button" class="btn btn--solido">Enviar mensaje</button>
+          <p style="margin-top: 12px; font-size: 0.8rem; color: var(--gris)">
+            Maqueta sin backend: el formulario no envía información.
+          </p>
+        </form>
+
+        <!-- Información adicional -->
+        <aside class="datos-contacto">
+          <h3>Contacto directo</h3>
+          <ul>
+            <li>Correo: contacto@luxtime.com</li>
+            <li>Teléfono: +41 22 555 0148</li>
+            <li>Boutique: Rue du Rhône 42, Ginebra</li>
+            <li>Horario: lunes a sábado, 10:00 – 19:00</li>
+          </ul>
+          <div class="redes">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">YouTube</a>
+            <a href="#">LinkedIn</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <footer class="pie">
+      <div class="contenedor pie__inner">
+        <span class="pie__marca">LuxTime</span>
+        <p>&copy; 2026 LuxTime. Todos los derechos reservados.</p>
+        <a href="mailto:contacto@luxtime.com">contacto@luxtime.com</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">Desarrollado por Equipo LuxTime</a>
+      </div>
+    </footer>
+  </body>
+</html>

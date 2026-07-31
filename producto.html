@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LuxTime | Aurum Classic — Detalle del producto</title>
+    <meta
+      name="description"
+      content="Ficha técnica del reloj LuxTime Aurum Classic: materiales, medidas, personalización simulada y modelos relacionados."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <div class="contenedor cabecera__inner">
+        <a href="index.html" class="marca">Lux<span>Time</span></a>
+        <input type="checkbox" id="menu" class="menu-check" />
+        <label for="menu" class="menu-btn">&#9776;</label>
+        <nav class="nav">
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
+            <li><a href="producto.html" class="activo">Producto</a></li>
+            <li><a href="historia.html">Historia</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="pagina-titulo">
+      <div class="contenedor">
+        <p class="migas">
+          <a href="index.html">Inicio</a> / <a href="catalogo.html">Catálogo</a> / Aurum Classic
+        </p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor detalle">
+        <!-- Imagen principal con zoom en hover -->
+        <div>
+          <div class="zoom">
+            <img src="img/banner-1.jpg" alt="LuxTime Aurum Classic, vista frontal" />
+          </div>
+          <div class="miniaturas">
+            <img src="img/banner-2.jpg" alt="Vista lateral" />
+            <img src="img/watch.jpg" alt="Vista de la esfera" />
+            <img src="img/banner-3.jpg" alt="Detalle del calibre" />
+          </div>
+          <p style="margin-top: 10px; font-size: 0.8rem; color: var(--gris)">
+            Pase el cursor sobre la imagen para ampliar el detalle.
+          </p>
+        </div>
+
+        <!-- Información -->
+        <div>
+          <div class="linea-oro"></div>
+          <h1 class="seccion-titulo">Aurum Classic</h1>
+          <p class="card__ref">Ref. LX-1001 · Edición numerada</p>
+          <p class="card__precio" style="font-size: 1.6rem; margin-top: 10px">$ 12.450 USD</p>
+          <div class="rating" style="margin-top: 8px">
+            <span class="estrellas e-96"><i></i></span> 4.8 · 212 valoraciones
+          </div>
+
+          <h3 style="margin-top: 26px; font-size: 1.1rem">Descripción técnica</h3>
+          <table class="ficha">
+            <tr><th>Caja</th><td>Oro rosa 18k pulido a espejo</td></tr>
+            <tr><th>Cristal</th><td>Zafiro antirreflejo doble cara</td></tr>
+            <tr><th>Diámetro</th><td>40,5 mm</td></tr>
+            <tr><th>Grosor</th><td>10,2 mm</td></tr>
+            <tr><th>Peso</th><td>132 g (con correa de piel)</td></tr>
+            <tr><th>Calibre</th><td>LX-77 automático, 218 componentes</td></tr>
+            <tr><th>Reserva de marcha</th><td>72 horas</td></tr>
+            <tr><th>Hermeticidad</th><td>100 m</td></tr>
+          </table>
+
+          <!-- Personalización simulada -->
+          <div class="opcion">
+            <p class="opcion__titulo">Correa</p>
+            <div class="chips">
+              <input type="radio" name="correa" id="c1" checked />
+              <label for="c1"><span class="muestra muestra--negro"></span> Piel negra</label>
+              <input type="radio" name="correa" id="c2" />
+              <label for="c2"><span class="muestra muestra--cafe"></span> Piel café</label>
+              <input type="radio" name="correa" id="c3" />
+              <label for="c3"><span class="muestra muestra--acero"></span> Acero</label>
+              <input type="radio" name="correa" id="c4" />
+              <label for="c4"><span class="muestra muestra--oro"></span> Oro rosa</label>
+            </div>
+          </div>
+
+          <div class="opcion">
+            <p class="opcion__titulo">Tipo de grabado</p>
+            <div class="chips">
+              <input type="radio" name="grabado" id="g1" checked />
+              <label for="g1">Sin grabado</label>
+              <input type="radio" name="grabado" id="g2" />
+              <label for="g2">Iniciales</label>
+              <input type="radio" name="grabado" id="g3" />
+              <label for="g3">Fecha</label>
+              <input type="radio" name="grabado" id="g4" />
+              <label for="g4">Frase corta</label>
+            </div>
+          </div>
+
+          <div class="opcion">
+            <p class="opcion__titulo">Texto del grabado (máx. 20 caracteres)</p>
+            <input class="grabado" type="text" maxlength="20" placeholder="H. L. · 1948" />
+          </div>
+
+          <a href="contacto.html" class="btn btn--solido">Solicitar esta pieza</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carrusel horizontal de productos relacionados -->
+    <section class="seccion" style="background: #101116">
+      <div class="contenedor">
+        <div class="linea-oro"></div>
+        <h2 class="seccion-titulo">Productos relacionados</h2>
+        <p class="seccion-sub">Desplace horizontalmente para recorrer la selección.</p>
+
+        <div class="carrusel">
+          <article class="card">
+            <div class="card__media">
+              <span class="etiqueta">En stock</span>
+              <img src="img/banner-2.jpg" alt="Marine Chrono" />
+            </div>
+            <div class="card__cuerpo">
+              <h3 class="card__nombre">Marine Chrono</h3>
+              <p class="card__precio">$ 9.980 USD</p>
+              <a href="producto.html" class="enlace-oro">Ver detalles</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__media">
+              <span class="etiqueta etiqueta--agotado">Agotado</span>
+              <img src="img/watch.jpg" alt="Heritage 48" />
+            </div>
+            <div class="card__cuerpo">
+              <h3 class="card__nombre">Heritage 48</h3>
+              <p class="card__precio">$ 15.200 USD</p>
+              <a href="producto.html" class="enlace-oro">Ver detalles</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__media">
+              <span class="etiqueta">En stock</span>
+              <img src="img/banner-3.jpg" alt="Atelier Skeleton" />
+            </div>
+            <div class="card__cuerpo">
+              <h3 class="card__nombre">Atelier Skeleton</h3>
+              <p class="card__precio">$ 21.700 USD</p>
+              <a href="producto.html" class="enlace-oro">Ver detalles</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__media">
+              <span class="etiqueta">En stock</span>
+              <img src="img/banner-1.jpg" alt="Royale Or" />
+            </div>
+            <div class="card__cuerpo">
+              <h3 class="card__nombre">Royale Or</h3>
+              <p class="card__precio">$ 32.900 USD</p>
+              <a href="producto.html" class="enlace-oro">Ver detalles</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card__media">
+              <span class="etiqueta">En stock</span>
+              <img src="img/banner-2.jpg" alt="Nocturne GMT" />
+            </div>
+            <div class="card__cuerpo">
+              <h3 class="card__nombre">Nocturne GMT</h3>
+              <p class="card__precio">$ 8.350 USD</p>
+              <a href="producto.html" class="enlace-oro">Ver detalles</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="pie">
+      <div class="contenedor pie__inner">
+        <span class="pie__marca">LuxTime</span>
+        <p>&copy; 2026 LuxTime. Todos los derechos reservados.</p>
+        <a href="mailto:contacto@luxtime.com">contacto@luxtime.com</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">Desarrollado por Equipo LuxTime</a>
+      </div>
+    </footer>
+  </body>
+</html>
